@@ -1,19 +1,468 @@
 <!doctype html>
 <html lang="ja">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="片付けパズル Tidy Fit の遊び方、アプリ内購入の復元方法、お問い合わせ。">
-<title>Tidy Fit サポート</title>
-<link rel="stylesheet" href="style.css">
-<header><a class="brand" href="./">Tidy Fit</a><nav aria-label="メニュー"><a href="./" aria-current="page">サポート</a><a href="privacy.html">プライバシー</a></nav></header>
-<main>
-  <section class="hero"><div><h1>Tidy Fit サポート</h1><p>小物を並べて、ぴたりと収まる心地よさ。片付けパズルの遊び方や購入の復元方法をご案内します。</p></div><img src="hero.jpg" alt="" fetchpriority="high"></section>
-  <section aria-labelledby="faq"><h2 id="faq">よくある質問</h2>
-    <details><summary>パズルはどうやって遊びますか？</summary><p>小物をドラッグして動かします。向きを変えられる小物はタップで回転します。手が止まったら、消しゴムのアイコンを開き、ヒントの紙を指でこすってみてください。</p></details>
-    <details><summary>フルバージョンの購入を復元するには？</summary><p>購入時と同じApple Accountを使い、アプリの「設定」から「購入を復元する」を選択してください。請求や返金については、<a href="https://support.apple.com/ja-jp/billing">Appleの請求とサブスクリプション窓口</a>をご利用ください。</p></details>
-    <details><summary>音や振動はオフにできますか？</summary><p>アプリの「設定」から、環境BGM、効果音、触覚フィードバックをそれぞれ切り替えられます。</p></details>
-  </section>
-  <section aria-labelledby="contact"><h2 id="contact">お問い合わせ</h2><p>不具合やご要望はGitHubで受け付けています。不具合の場合は、端末の機種、OSのバージョン、問題が起きた操作をお知らせください。</p><a class="button" href="https://github.com/ki-84/tidy-fit-support/issues/new">GitHubで問い合わせる</a><p class="note">投稿は公開されます。メールアドレスや注文番号などの個人情報は記載しないでください。</p></section>
-</main>
-<footer><a href="privacy.html">プライバシーポリシー</a></footer>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tidy Fit：片付けパズル — はめて並べて、脳がとろける快感ASMRパズル</title>
+  <meta name="description" content="並べるだけじゃない。「スポッ！」と型抜きくぼみにハマる究極の快感。新モード「ピッタリ収納」全8ケース＆本編30面＋季節アーカイブ＋毎日の片付け全10種。広告ゼロ・1回買い切り。">
+  <meta property="og:title" content="Tidy Fit：片付けパズル — 新モード「ピッタリ収納」登場">
+  <meta property="og:description" content="工具箱・カメラ機材・ショコラ・バニティの型抜きくぼみにスポッと嵌める快感パズル。全41ステージ・8素材の物理ASMR音・広告ゼロ。">
+  <meta property="og:image" content="https://ki-84.github.io/tidy-fit-support/hero.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sticky Editorial Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <span class="brand-seal" aria-hidden="true">✦</span>
+        <span class="brand-text">
+          <strong>Tidy Fit</strong>
+          <small>ちょっとだけ、きれいに。</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="#precision-fit">ピッタリ収納</a>
+        <a href="#chapters">全41ステージ</a>
+        <a href="#asmr">音と触覚</a>
+        <a href="#pricing">フル版</a>
+        <a href="#support">サポート</a>
+        <a class="nav-cta" href="https://apps.apple.com/jp/app/id6846924689" target="_blank" rel="noopener">App Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- CINEMATIC HERO -->
+    <section class="hero-stage">
+      <div class="hero-glow hero-glow-gold" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-emerald" aria-hidden="true"></div>
+      <div class="hero-sparkles" aria-hidden="true">
+        <span class="sp sp-1">✦</span>
+        <span class="sp sp-2">✧</span>
+        <span class="sp sp-3">✦</span>
+        <span class="sp sp-4">✧</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="pill-dot"></span>
+            v1.1 大型アップデート — 新モード「ピッタリ収納」登場
+          </div>
+
+          <h1>
+            並べて、はめて、<br>
+            <span class="gold-shimmer">脳がとろける</span><br>
+            片付けの快感。
+          </h1>
+
+          <p class="hero-lead">
+            色えんぴつや食器を並べる心地よさに加え、工具箱・カメラ機材・バニティ・宝石箱の
+            <strong>「型抜きくぼみ」へスポッと収める</strong>極上の快感モードを新搭載。<br>
+            8素材の物理ASMRサウンドとCoreHapticsの2段カチッ触覚で、指先から心まで整うクラフトパズル。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-gold" href="https://apps.apple.com/jp/app/id6846924689" target="_blank" rel="noopener">
+              <span class="btn-icon" aria-hidden="true"></span>
+              App Store で無料体験をはじめる
+            </a>
+            <a class="btn-ghost" href="#precision-fit">全8ケースを見る ↓</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>41</strong>
+              <span>収録ステージ</span>
+            </div>
+            <div class="metric">
+              <strong>8<small>種</small></strong>
+              <span>型抜きケース</span>
+            </div>
+            <div class="metric">
+              <strong>0<small>回</small></strong>
+              <span>広告・時間制限</span>
+            </div>
+            <div class="metric">
+              <strong>¥480</strong>
+              <span>買い切りフル版</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Phone Luxury Fanned Showcase -->
+        <div class="hero-visual" aria-label="Tidy Fit プレイ画面プレビュー">
+          <div class="phone-fan">
+            <figure class="phone-mock phone-left">
+              <img src="assets/fit1_chocolate.png" alt="F-1 ショコラの宝石箱（型抜きくぼみパズル）" loading="eager">
+              <figcaption>F-1 ショコラの宝石箱</figcaption>
+            </figure>
+            <figure class="phone-mock phone-center">
+              <div class="phone-aura" aria-hidden="true"></div>
+              <img src="assets/fit2_toolbox.png" alt="F-2 職人の工具ケース（EVAスポンジ型抜き）" loading="eager">
+              <figcaption>✦ F-2 職人の工具ケース</figcaption>
+            </figure>
+            <figure class="phone-mock phone-right">
+              <img src="assets/fit4_vanity.png" alt="F-4 お化粧バニティケース（ローズベルベット）" loading="eager">
+              <figcaption>F-4 バニティケース</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW FLAGSHIP MODE: PRECISION FIT -->
+    <section id="precision-fit" class="section-precision">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker kicker-emerald">NEW FLAGSHIP MODE — PRECISION FIT</span>
+          <h2>型抜きくぼみに、「スポッ！」と収まる<br>新モード <span class="text-emerald">ピッタリ収納</span></h2>
+          <p class="section-sub">
+            スポンジ・ベルベット・ウォールナット木彫り・桐箱に彫り込まれた精密なくぼみ。<br>
+            形と向きを合わせてはめ込む瞬間の、鳥肌が立つようなシンデレラフィットを8つのテーマで。
+          </p>
+        </div>
+
+        <!-- 3-Step Tactile Science -->
+        <div class="tactile-steps">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>ドラッグで空きくぼみが発光</h3>
+            <p>アイテムを持ち上げると対応する空きくぼみが淡く点灯。近づけると<strong>フィット予測ゴースト</strong>がくぼみ内にピタッと浮かび上がります。</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>1タップ回転＆影が消えるツライチ装着</h3>
+            <p>角度が違うときは回転ガイドを表示。ぴったり合わせて指を離すと、机の影が消えてくぼみの底へ<strong>ツライチに沈み込み</strong>、真鍮の光輪が広がります。</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>2段カチッ触覚＆音階上昇チャイム</h3>
+            <p>底に着く「コトッ」＋嵌まる「カチッ」の2段CoreHaptics振動。収めるたびに心地よく音階が上がり、不適合くぼみでは軽く弾き返すストレスフリー設計。</p>
+          </article>
+        </div>
+
+        <!-- Interactive 8-Case Spotlight -->
+        <div class="case-spotlight">
+          <div class="case-tabs" role="tablist" aria-label="ピッタリ収納 8ケース一覧">
+            <button class="case-tab is-active" role="tab" aria-selected="true" data-case="0">F-1 ショコラ</button>
+            <button class="case-tab" role="tab" aria-selected="false" data-case="1">F-2 工具ケース</button>
+            <button class="case-tab" role="tab" aria-selected="false" data-case="2">F-3 カメラ機材</button>
+            <button class="case-tab" role="tab" aria-selected="false" data-case="3">F-4 バニティ</button>
+            <button class="case-tab" role="tab" aria-selected="false" data-case="4">F-5 時計と宝石</button>
+            <button class="case-tab" role="tab" aria-selected="false" data-case="5">F-6 万年筆木箱</button>
+            <button class="case-tab" role="tab" aria-selected="false" data-case="6">F-7 茶道具桐箱</button>
+            <button class="case-tab" role="tab" aria-selected="false" data-case="7">F-8 ガジェット</button>
+          </div>
+
+          <div class="spotlight-stage">
+            <div class="spotlight-device">
+              <img id="spotlight-img" src="assets/fit1_chocolate.png" alt="F-1 ショコラの宝石箱">
+            </div>
+            <div class="spotlight-info">
+              <div class="spotlight-badges">
+                <span id="spotlight-code" class="badge-code">CASE F-1</span>
+                <span id="spotlight-tier" class="badge-tier badge-free">無料体験で遊べる</span>
+                <span id="spotlight-material" class="badge-mat">ココア型抜きトレー</span>
+              </div>
+              <h3 id="spotlight-title">ショコラの宝石箱</h3>
+              <p id="spotlight-desc">
+                ハート・花形・ダイヤ・キャラメルバトン・3色の丸トリュフ。深いココアの型抜きへスポッと収める最初の快感体験。トリュフのカカオ濃淡グラデで別解スターも獲得できます。
+              </p>
+              <div class="spotlight-meta">
+                <div><span>くぼみ数</span><strong id="spotlight-slots">7ヶ所</strong></div>
+                <div><span>収録された答え</span><strong id="spotlight-solutions">2通り（複数解）</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full 8-Case Filmstrip Gallery -->
+        <div class="cases-grid" aria-label="全8ケースギャラリー">
+          <figure class="case-tile"><img src="assets/fit1_chocolate.png" alt="F-1 ショコラの宝石箱" loading="lazy"><figcaption><b>F-1 ショコラの宝石箱</b><span>無料体験・ココア型抜き</span></figcaption></figure>
+          <figure class="case-tile"><img src="assets/fit2_toolbox.png" alt="F-2 職人の工具ケース" loading="lazy"><figcaption><b>F-2 職人の工具ケース</b><span>EVAスポンジ・7種異形工具</span></figcaption></figure>
+          <figure class="case-tile"><img src="assets/fit3_camera.png" alt="F-3 カメラマンの機材ケース" loading="lazy"><figcaption><b>F-3 カメラマンの機材ケース</b><span>濃紺保護フォーム・フィルム3本</span></figcaption></figure>
+          <figure class="case-tile"><img src="assets/fit4_vanity.png" alt="F-4 お化粧バニティケース" loading="lazy"><figcaption><b>F-4 お化粧バニティケース</b><span>ローズベルベット・リップ4本</span></figcaption></figure>
+          <figure class="case-tile"><img src="assets/fit5_jewelry.png" alt="F-5 時計と宝石のベルベット箱" loading="lazy"><figcaption><b>F-5 時計と宝石のベルベット箱</b><span>深緑ベルベット・腕時計＆指輪</span></figcaption></figure>
+          <figure class="case-tile"><img src="assets/fit6_fountainpen.png" alt="F-6 万年筆と文具の特製木箱" loading="lazy"><figcaption><b>F-6 万年筆と文具の特製木箱</b><span>ウォールナット木彫り溝</span></figcaption></figure>
+          <figure class="case-tile"><img src="assets/fit7_tea.png" alt="F-7 茶道具の桐箱" loading="lazy"><figcaption><b>F-7 茶道具の桐箱</b><span>桐箱×鶯色ちりめん型抜き</span></figcaption></figure>
+          <figure class="case-tile"><img src="assets/fit8_gadget.png" alt="F-8 旅のガジェットポーチ" loading="lazy"><figcaption><b>F-8 旅のガジェットポーチ</b><span>タンレザー縁×モールドフェルト</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASSIC 5 CHAPTERS + ARCHIVE + DAILY -->
+    <section id="chapters" class="section-chapters">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker kicker-terracotta">5 CHAPTERS + ARCHIVE + DAILY — ALL 41 STAGES</span>
+          <h2>1つの机に、いくつもの“正解”がある。<br>水彩クラフトの<span class="text-terracotta">並べる片付け</span></h2>
+          <p class="section-sub">
+            長さ順・にじいろ順・模様揃え・左右対称・積み上げ・仕分け。<br>
+            2〜3通りの別解スターを探す奥深さに、おじゃま猫や消しゴムヒントの遊び心を添えて。
+          </p>
+        </div>
+
+        <div class="chapter-cards">
+          <article class="chapter-card">
+            <img src="assets/art_chapter_desk.jpg" alt="Chapter 1 机と引き出し" loading="lazy">
+            <div class="chapter-body">
+              <span class="ch-tag ch-free">Ch.1 無料体験 6面</span>
+              <h3>机と引き出し</h3>
+              <p>ポストカード・6本の色えんぴつ・散らばった付箋・文具トレイ・文庫本積み。</p>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="assets/art_chapter_kitchen.jpg" alt="Chapter 2 キッチンと食卓" loading="lazy">
+            <div class="chapter-body">
+              <span class="ch-tag">Ch.2 全6面</span>
+              <h3>キッチンと食卓</h3>
+              <p>スパイス瓶・カトラリー・おべんとう箱・お皿重ね・ティーバッグ・クッキー缶。</p>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="assets/art_chapter_cozy.jpg" alt="Chapter 3 くらしの小物" loading="lazy">
+            <div class="chapter-body">
+              <span class="ch-tag">Ch.3 全6面</span>
+              <h3>くらしの小物</h3>
+              <p>ボタン箱・額縁ギャラリー・工具ケース・ボタニカル標本・記念切手・鍵の隠し箱。</p>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="assets/art_chapter_atelier.jpg" alt="Chapter 4 アトリエと手仕事" loading="lazy">
+            <div class="chapter-body">
+              <span class="ch-tag">Ch.4 全6面</span>
+              <h3>アトリエと手仕事</h3>
+              <p>絵の具チューブ・糸巻き・押し花しおり・パレット箱・懐中時計・マステ積み。</p>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="assets/art_chapter_living.jpg" alt="Chapter 5 午後のリビング" loading="lazy">
+            <div class="chapter-body">
+              <span class="ch-tag">Ch.5 全6面</span>
+              <h3>午後のリビング</h3>
+              <p>レコードジャケット・珈琲カップ・キャンドル・封蝋の手紙・チェス箱・猫のおもちゃ。</p>
+            </div>
+          </article>
+          <article class="chapter-card">
+            <img src="assets/art_chapter_archive.jpg" alt="季節のアーカイブ＆きょうの片付け" loading="lazy">
+            <div class="chapter-body">
+              <span class="ch-tag ch-gold">特別コレクション</span>
+              <h3>季節アーカイブ＆毎日パズル</h3>
+              <p>春・秋・冬の3面＋日替わり「きょうの片付け」全10種（型抜きショコラ・ミニ工具含む）。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="delight-ribbon">
+          <div class="delight-item"><strong>✦ 複数解スター</strong><span>1つのステージに2〜3通りの片付け方</span></div>
+          <div class="delight-item"><strong>✎ 消しゴムヒント</strong><span>指でこすって手描き正解スケッチを少しずつ表示</span></div>
+          <div class="delight-item"><strong>🐾 おじゃま猫＆スキップ</strong><span>猫のいたずらや「そのままにする」で気楽に進行</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASMR & HAPTICS -->
+    <section id="asmr" class="section-asmr">
+      <div class="container asmr-grid">
+        <div class="asmr-copy">
+          <span class="kicker kicker-gold">CRAFT ASMR AUDIO &amp; COREHAPTICS</span>
+          <h2>聴くだけで、肩の力が抜ける。<br>8素材の物理ASMR＆フェルトピアノ</h2>
+          <p>
+            木・紙・陶器・ガラス・金属・プラスチック・ソフト・葉——画面に描かれたアイテムの材質と大きさに応じて、響きと音程が自然に変化。
+            穏やかなフェルトピアノの環境BGMと、iPhone の Taptic Engine が刻む精密なスナップ振動が、至福の没入感を生み出します。
+          </p>
+          <div class="material-chips">
+            <span>🪵 木材</span><span>📄 紙・和紙</span><span>🏺 陶器</span><span>🥂 ガラス</span>
+            <span>🔧 金属</span><span>💄 プラスチック</span><span>🍫 ソフト</span><span>🍃 葉・茶葉</span>
+          </div>
+        </div>
+        <div class="asmr-art">
+          <img src="hero.jpg" alt="陽だまりの机と眠る茶トラ猫の水彩イラスト" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING COMPARISON (FREE VS FULL EDITION) -->
+    <section id="pricing" class="section-pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker kicker-gold">TRY BEFORE YOU BUY — ZERO ADS FOREVER</span>
+          <h2>広告ゼロ・サブスクなし。<br>納得してから選べる、誠実な買い切り設計</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-top">
+              <span class="price-badge">まずはお試し</span>
+              <h3>無料体験</h3>
+              <div class="price-num">¥0</div>
+            </div>
+            <ul>
+              <li>本編 Chapter 1「机と引き出し」全6ステージ</li>
+              <li><strong>新モード「ピッタリ収納」Case 1 ショコラの宝石箱</strong></li>
+              <li>季節のアーカイブ「秋の落ち葉」1面</li>
+              <li>「きょうの片付け」3回分お試し</li>
+              <li>バナー広告・動画広告は体験版でも完全ゼロ</li>
+            </ul>
+          </article>
+
+          <article class="price-card price-featured">
+            <div class="price-top">
+              <span class="price-badge badge-gold">おすすめ・1回買い切り</span>
+              <h3>Tidy Fit フルエディション</h3>
+              <div class="price-num">¥480 <small>1回限り・月額なし</small></div>
+            </div>
+            <ul>
+              <li><strong>新モード「ピッタリ収納」全8ケース完全解放</strong>（工具・カメラ・バニティ・宝石・万年筆・茶道具・ガジェット）</li>
+              <li><strong>本編全5チャプター30面＋季節アーカイブ全3面</strong>（全41ステージ）</li>
+              <li><strong>「きょうの片付け」全10種を毎日ずっと無制限</strong></li>
+              <li>広告完全ゼロ・オフラインプレイ対応</li>
+              <li>ファミリー共有対応・追加請求一切なし</li>
+            </ul>
+            <a class="btn-gold btn-full" href="https://apps.apple.com/jp/app/id6846924689" target="_blank" rel="noopener">
+              App Store でダウンロード
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT / FAQ / CONTACT (App Store Review Compliant) -->
+    <section id="support" class="section-support">
+      <div class="container support-wrap">
+        <div class="section-head">
+          <span class="kicker">SUPPORT &amp; FAQ</span>
+          <h2 id="faq">サポート・よくある質問</h2>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>パズルはどうやって遊びますか？</summary>
+            <p>アイテムをドラッグして動かし、向きを変えられるものは1タップで回転（持ち上げ中に別の指でタップして回転することもできます）。「ピッタリ収納」ではドラッグすると形の合う空きくぼみが淡く光り、近づけると予測ゴーストが表示されます。迷ったときは右上の消しゴムアイコンを開き、ヒントの紙を指でこすってみてください。</p>
+          </details>
+          <details>
+            <summary>フルエディションの購入を復元するには？</summary>
+            <p>購入時と同じ Apple Account でサインインした状態で、アプリ右上の歯車「設定」から「購入を復元する」を選択してください。請求や返金については、<a href="https://support.apple.com/ja-jp/billing" target="_blank" rel="noopener">Appleの請求とサブスクリプション窓口</a>をご利用ください。</p>
+          </details>
+          <details>
+            <summary>音・BGM・振動は個別にオフにできますか？</summary>
+            <p>はい。アプリ内の「設定」から、環境BGM（フェルトピアノ）、効果音（素材別ASMRサウンド）、触覚フィードバック（CoreHaptics振動）をそれぞれ個別にオン／オフできます。</p>
+          </details>
+          <details>
+            <summary>iPad やファミリー共有に対応していますか？</summary>
+            <p>はい。iPhone・iPad の両方に対応しており、フルエディション（1回買い切り）は Apple のファミリー共有にも対応しています。</p>
+          </details>
+        </div>
+
+        <div id="contact" class="contact-card">
+          <div>
+            <h3>お問い合わせ・不具合報告</h3>
+            <p>不具合のご報告や「こんな型抜きケースを追加してほしい！」といったご要望は、GitHub サポート窓口にて受け付けています。不具合の場合は端末の機種・OSバージョン・発生したステージ名をお知らせください。</p>
+            <p class="contact-note">※ 投稿内容は公開されます。メールアドレスや注文番号などの個人情報は記載しないでください。</p>
+          </div>
+          <a class="btn-outline" href="https://github.com/ki-84/tidy-fit-support/issues/new" target="_blank" rel="noopener">GitHub で問い合わせる</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Nobuaki Kuwabara — Tidy Fit：片付けパズル</p>
+      <div class="footer-links">
+        <a href="#precision-fit">ピッタリ収納</a>
+        <a href="#support">サポート</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const CASES = [
+        {
+          code: "CASE F-1", tier: "無料体験で遊べる", free: true, mat: "ココア型抜きトレー",
+          title: "ショコラの宝石箱", slots: "7ヶ所", solutions: "2通り（複数解）", img: "assets/fit1_chocolate.png",
+          desc: "ハート・花形・ダイヤ・キャラメルバトン・3色の丸トリュフ。深いココアの型抜きへスポッと収める最初の快感体験。トリュフのカカオ濃淡グラデで別解スターも獲得できます。"
+        },
+        {
+          code: "CASE F-2", tier: "フルエディション限定", free: false, mat: "チャコール EVA スポンジ",
+          title: "職人の工具ケース", slots: "7ヶ所", solutions: "1通り（精密収納）", img: "assets/fit2_toolbox.png",
+          desc: "T字ハンマー・両口スパナ・ドライバー・ラジオペンチ・L字六角レンチ・水平器・巻尺。7種の異形工具を90°ずつ回しながら、精密なEVAフォームの凹みへ完璧フィット。"
+        },
+        {
+          code: "CASE F-3", tier: "フルエディション限定", free: false, mat: "濃紺 精密保護フォーム",
+          title: "カメラマンの機材ケース", slots: "8ヶ所", solutions: "2通り（ISO順 / 色順）", img: "assets/fit3_camera.png",
+          desc: "一眼カメラ本体・望遠レンズ・単焦点レンズ・L字ストロボ・エアブロワー・35mmフィルム缶3本。右列のフィルムはISO感度順・色相順の2通りで星を獲得できます。"
+        },
+        {
+          code: "CASE F-4", tier: "フルエディション限定", free: false, mat: "ローズベージュ・ベルベット",
+          title: "お化粧バニティケース", slots: "8ヶ所", solutions: "2通り（色グラデ / 金リング順）", img: "assets/fit4_vanity.png",
+          desc: "丸コンパクトミラー・香水ボトル・ビューラー・チークブラシ・4本のリップスティック。淡い桃色から深いワイン色への濃淡順、または金リング本数順の2解を収録。"
+        },
+        {
+          code: "CASE F-5", tier: "フルエディション限定", free: false, mat: "深緑ベルベット × ウォールナット",
+          title: "時計と宝石のベルベット箱", slots: "7ヶ所", solutions: "2通り（色相順 / 宝石サイズ順）", img: "assets/fit5_jewelry.png",
+          desc: "革ベルト腕時計・八角懐中時計・三日月ブローチ・アンティーク鍵ブローチ・3つの宝石リング。ルビー・エメラルド・サファイアを色順またはカラット順で美しく収納。"
+        },
+        {
+          code: "CASE F-6", tier: "フルエディション限定", free: false, mat: "ウォールナット木彫り溝",
+          title: "万年筆と文具の特製木箱", slots: "7ヶ所", solutions: "2通り（軸色順 / 金帯順）", img: "assets/fit6_fountainpen.png",
+          desc: "八角ガラスインク瓶・替えペン先丸缶・封蝋スタンプ・L字真鍮ペーパーナイフ・3本の万年筆。ペン先を同じ向きに揃えて木彫り溝へ収める書斎の至福。"
+        },
+        {
+          code: "CASE F-7", tier: "フルエディション限定", free: false, mat: "桐箱 × 鶯色ちりめん型抜き",
+          title: "茶道具の桐箱", slots: "6ヶ所", solutions: "1通り（精密収納）", img: "assets/fit7_tea.png",
+          desc: "黒楽抹茶碗・蒔絵の花形棗・竹の茶筅・麻の茶巾箱・黒文字と懐紙・竹の茶杓。和の静けさに包まれながら、6点の茶道具を桐箱へしずかに収めます。"
+        },
+        {
+          code: "CASE F-8", tier: "フルエディション限定", free: false, mat: "タンレザー縁 × モールドフェルト",
+          title: "旅のガジェットポーチ", slots: "8ヶ所", solutions: "2通り（色順 / 巻き数順）", img: "assets/fit8_gadget.png",
+          desc: "U字ヘッドホン・モバイルバッテリー・パスポート・L字プラグ・ミニ三脚・3本の編み込みケーブル。旅支度が楽しくなる現代派オーガナイザー。"
+        }
+      ];
+
+      const tabs = document.querySelectorAll(".case-tab");
+      const img = document.getElementById("spotlight-img");
+      const code = document.getElementById("spotlight-code");
+      const tier = document.getElementById("spotlight-tier");
+      const mat = document.getElementById("spotlight-material");
+      const title = document.getElementById("spotlight-title");
+      const desc = document.getElementById("spotlight-desc");
+      const slots = document.getElementById("spotlight-slots");
+      const sols = document.getElementById("spotlight-solutions");
+
+      tabs.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = CASES[Number(btn.dataset.case)];
+          if (!item) return;
+          tabs.forEach((b) => {
+            b.classList.toggle("is-active", b === btn);
+            b.setAttribute("aria-selected", b === btn ? "true" : "false");
+          });
+          img.style.opacity = "0.25";
+          setTimeout(() => {
+            img.src = item.img;
+            img.alt = item.code + " " + item.title;
+            code.textContent = item.code;
+            tier.textContent = item.tier;
+            tier.className = "badge-tier " + (item.free ? "badge-free" : "badge-paid");
+            mat.textContent = item.mat;
+            title.textContent = item.title;
+            desc.textContent = item.desc;
+            slots.textContent = item.slots;
+            sols.textContent = item.solutions;
+            img.style.opacity = "1";
+          }, 110);
+        });
+      });
+    })();
+  </script>
+</body>
 </html>
