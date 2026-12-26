@@ -108,6 +108,24 @@ a { color: inherit; }
   box-shadow: 0 6px 16px rgba(200, 157, 76, 0.32);
 }
 .site-nav .nav-cta:hover { transform: translateY(-1px); color: var(--espresso); }
+.lang-select {
+  appearance: none;
+  border: 1px solid rgba(21, 56, 92, 0.24);
+  background: #fffdf8;
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+html[dir="rtl"] .hero-grid,
+html[dir="rtl"] .asmr-grid,
+html[dir="rtl"] .spotlight-stage,
+html[dir="rtl"] .encyclopedia-feature {
+  direction: rtl;
+}
 
 /* Hero (Prussian Cyanotype Blueprint Stage) */
 .hero-stage {
