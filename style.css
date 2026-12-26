@@ -178,12 +178,12 @@ html[dir="rtl"] .encyclopedia-feature {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 15px;
+  padding: 7px 14px;
   border-radius: 999px;
   background: rgba(242, 213, 142, 0.14);
   border: 1px solid rgba(242, 213, 142, 0.48);
   color: var(--gold-light);
-  font-size: 0.82rem;
+  font-size: 0.77rem;
   font-weight: 700;
   margin-bottom: 18px;
 }
@@ -191,13 +191,16 @@ html[dir="rtl"] .encyclopedia-feature {
   width: 8px; height: 8px; border-radius: 50%;
   background: var(--gold-light);
   box-shadow: 0 0 12px var(--gold-light);
+  flex-shrink: 0;
 }
 .hero-copy h1 {
   margin: 0 0 18px;
   font-family: var(--serif);
-  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
-  line-height: 1.2;
+  font-size: clamp(1.95rem, 3.6vw, 2.95rem);
+  line-height: 1.24;
   letter-spacing: 0.02em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 .gold-shimmer {
   background: linear-gradient(120deg, #fff3c7 0%, #f1ca70 45%, #fff6d9 75%, #d6a444 100%);
@@ -292,12 +295,12 @@ html[dir="rtl"] .encyclopedia-feature {
   font-weight: 700;
   color: #efe2cb;
 }
-.phone-left { transform: translateX(42px) translateY(22px) rotate(-9deg) scale(0.86); z-index: 1; opacity: 0.94; }
-.phone-center { width: 248px; z-index: 3; border-color: rgba(245, 220, 146, 0.84); }
-.phone-right { transform: translateX(-42px) translateY(26px) rotate(9deg) scale(0.86); z-index: 2; opacity: 0.94; }
-.phone-left:hover { transform: translateX(28px) translateY(8px) rotate(-4deg) scale(0.93); z-index: 4; }
+.phone-left { transform: translateX(22px) translateY(22px) rotate(-8deg) scale(0.86); z-index: 1; opacity: 0.94; }
+.phone-center { width: 244px; z-index: 3; border-color: rgba(245, 220, 146, 0.84); }
+.phone-right { transform: translateX(-22px) translateY(26px) rotate(8deg) scale(0.86); z-index: 2; opacity: 0.94; }
+.phone-left:hover { transform: translateX(12px) translateY(8px) rotate(-4deg) scale(0.93); z-index: 4; }
 .phone-center:hover { transform: translateY(-8px) scale(1.03); }
-.phone-right:hover { transform: translateX(-28px) translateY(10px) rotate(4deg) scale(0.93); z-index: 4; }
+.phone-right:hover { transform: translateX(-12px) translateY(10px) rotate(4deg) scale(0.93); z-index: 4; }
 .phone-aura {
   position: absolute;
   inset: -18px;
